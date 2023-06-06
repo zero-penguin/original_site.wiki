@@ -88,13 +88,14 @@
 
 
 # 画面
-<img src="https://pbs.twimg.com/media/Fx8WlU0aUAM6aPu?format=jpg&name=large" alt="エビフライトライアングル" title="サンプル">
+<img src="https://pbs.twimg.com/media/Fx8WlU0aUAM6aPu?format=jpg&name=large"><br>
 
-<br>
-
-閲覧画面<br>
+↑閲覧画面<br>
 他人の夢日記をユーザーが閲覧する画面です。<br>
-投稿画面<br>
+
+<img src="https://pbs.twimg.com/media/Fx8WlU_aYAIAivX?format=jpg&name=large">
+
+↑投稿画面<br>
 ユーザーが自分の夢日記を投稿する画面です。<br>
 
 
