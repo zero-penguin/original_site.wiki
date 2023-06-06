@@ -88,7 +88,7 @@
 
 
 # 画面
-https://twitter.com/ArakakiTky/status/1666075286843301893/photo/1
+<img src="https://pbs.twimg.com/media/Fx8WlU0aUAM6aPu?format=jpg&name=large" alt="エビフライトライアングル" title="サンプル">
 
 <br>
 
