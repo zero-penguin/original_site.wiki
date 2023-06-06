@@ -88,7 +88,7 @@
 
 
 # 画面
-![](https://twitter.com/ArakakiTky/status/1666075286843301893/photo/1)
+https://twitter.com/ArakakiTky/status/1666075286843301893/photo/1
 
 <br>
 
