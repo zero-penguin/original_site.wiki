@@ -88,8 +88,8 @@
 
 
 # 画面
+![](https://twitter.com/ArakakiTky/status/1666075286843301893/photo)
 
-https://www.canva.com/design/DAFlC293JO0/view　　
 <br>
 
 閲覧画面<br>
