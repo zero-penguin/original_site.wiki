@@ -103,7 +103,7 @@
 <img src="https://pbs.twimg.com/media/Fx8WlU0aUAM6aPu?format=jpg&name=large"><br>
 
 ↑閲覧画面<br>
-他人の夢日記をユーザーが閲覧する画面です。<br>
+他人の夢日記をユーザーが閲覧する画面です。下にスクロールすると以下の画面に移動します。<br>
 
 <img src="https://pbs.twimg.com/media/Fx8WlU_aYAIAivX?format=jpg&name=large">
 
