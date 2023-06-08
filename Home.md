@@ -182,7 +182,10 @@ Twitter<br>
 | 評価機能            | ユーザーは他のユーザーの日記をいいねできる。<br>返信することができる。 |
 | 投稿検索機能        | ユーザーはユーザー名で検索できる。<br>ユーザーは#タグで検索できる。 |<br><br>
 
-# 画面遷移図
+# 画面設計図<br>
+https://drive.google.com/file/d/1J4AUKsfH56dZeWdPIlx6cgonzRfnNp9x/view?usp=sharing
+<br>
+# 画面遷移図<br>
 
 https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1iFzuuOFcFXbHkmf2RRjVHScSEOnIjvvB
 <br>
