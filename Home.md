@@ -196,7 +196,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 <br>
 
 # データ設計書<br>
-<br>
+
 **テーブル名: ユーザー**
 
 | データ項目     | カラム名      | データ型       | 概要                            |
@@ -206,8 +206,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | パスワード    | password     | VARCHAR(255) | パスワード                       |
 | Eメールアドレス| email       | VARCHAR(255) | Eメールアドレス                  |
 | 作成日時      | created_at   | DATETIME     | ユーザーの作成日時               |
-<br>
-失礼しました。以下に夢日記テーブルに追加された2つのデータ項目を示します。
+
 
 **テーブル名: 夢日記**
 
