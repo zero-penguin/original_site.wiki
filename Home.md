@@ -197,7 +197,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 
 # データ設計書<br>
 <br>
-**テーブル名: ユーザー**<br>
+**テーブル名: ユーザー**
 
 | データ項目     | カラム名      | データ型       | 概要                            |
 |---------------|--------------|--------------|--------------------------------|
@@ -206,7 +206,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | パスワード    | password     | VARCHAR(255) | パスワード                       |
 | Eメールアドレス| email       | VARCHAR(255) | Eメールアドレス                  |
 | 作成日時      | created_at   | DATETIME     | ユーザーの作成日時               |
-
+<br>
 **テーブル名: 夢日記**
 
 | データ項目    | カラム名      | データ型       | 概要                            |
