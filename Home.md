@@ -190,4 +190,9 @@ https://drive.google.com/file/d/1J4AUKsfH56dZeWdPIlx6cgonzRfnNp9x/view?usp=shari
 https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1iFzuuOFcFXbHkmf2RRjVHScSEOnIjvvB
 <br>
 
+# ER図<br>
+
+https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=sharing
+<br>
+
 
