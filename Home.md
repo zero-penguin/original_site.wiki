@@ -197,8 +197,8 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 
 # データ設計書<br>
 <br>
-**テーブル名: ユーザー**
-<br>
+**テーブル名: ユーザー**<br>
+
 | データ項目     | カラム名      | データ型       | 概要                            |
 |---------------|--------------|--------------|--------------------------------|
 | ID            | id           | INT          | ユーザーの一意の識別子           |
@@ -206,7 +206,6 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | パスワード    | password     | VARCHAR(255) | パスワード                       |
 | Eメールアドレス| email       | VARCHAR(255) | Eメールアドレス                  |
 | 作成日時      | created_at   | DATETIME     | ユーザーの作成日時               |
-<br>
 
 **テーブル名: 夢日記**
 
@@ -217,7 +216,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | タイトル     | title        | VARCHAR(255) | 夢日記のタイトル                |
 | 内容         | content      | TEXT         | 夢日記の内容                    |
 | 作成日時     | created_at   | DATETIME     | 夢日記の作成日時                 |
-| アイコン     | icon         | VARCHAR(255) | 夢日記のアイコン                |
+| アイコン     | icon         |未定| 夢日記のアイコン                |
 | ハッシュタグ | hashtag      | VARCHAR(255) | 夢日記に関連するハッシュタグ    |
 <br>
 
