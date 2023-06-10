@@ -195,4 +195,28 @@ https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&n
 https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=sharing
 <br>
 
+# データ設計書<br>
+
+
+**テーブル名: ユーザー**<br>
+
+| カラム名       | データ型     |
+|---------------|--------------|
+| ID            | INT          |
+| ユーザー名       | VARCHAR(255) |
+| パスワード       | VARCHAR(255) |
+| eメールアドレス | VARCHAR(255) |
+<br>
+
+**テーブル名: 夢日記**<br>
+
+| カラム名    | データ型         |
+|------------|----------------|
+| ID         | INT            |
+| ユーザーID    | INT            |
+| タイトル      | VARCHAR(255)   |
+| 内容        | TEXT           |
+| アイコン      | VARCHAR(255)   |
+| ハッシュタグ   | VARCHAR(255)   |
+<br>
 
