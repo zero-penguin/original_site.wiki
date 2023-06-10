@@ -214,7 +214,7 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | ユーザーID    | INT            | 夢日記を作成したユーザーのID              |
 | タイトル      | VARCHAR(255)   | 夢日記のタイトル                          |
 | 内容        | TEXT           | 夢日記の詳細な内容                         |
-| アイコン      | VARCHAR(255)   | 夢日記の内容に基づいて生成されたアイコン      |
+| アイコン      | 未定 | 夢日記の内容に基づいて生成されたアイコン      |
 | ハッシュタグ   | VARCHAR(255)   | 夢日記に関連するハッシュタグ               |
 <br>
 
