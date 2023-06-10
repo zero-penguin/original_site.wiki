@@ -201,25 +201,27 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 
 | データ項目     | カラム名      | データ型       | 概要                            |
 |---------------|--------------|--------------|--------------------------------|
-| ID            | id           | INT          | ユーザーの一意の識別子           |
+| ユーザーID            | user_id           | INT          | ユーザーの一意の識別子           |
 | ユーザー名    | username     | VARCHAR(255) | ユーザー名                       |
 | パスワード    | password     | VARCHAR(255) | パスワード                       |
 | Eメールアドレス| email       | VARCHAR(255) | Eメールアドレス                  |
 | 作成日時      | created_at   | DATETIME     | ユーザーの作成日時               |
 <br>
- - テーブル名: ユーザー
+失礼しました。以下に夢日記テーブルに追加された2つのデータ項目を示します。
+
+**テーブル名: 夢日記**
 
 | データ項目        | カラム名       | データ型       | 概要                            |
 |------------------|---------------|--------------|--------------------------------|
-| ID               | id            | INT          | ユーザーの一意の識別子           |
-| ユーザー名       | username      | VARCHAR(255) | ユーザー名                       |
-| パスワード       | password      | VARCHAR(255) | パスワード                       |
-| Eメールアドレス | email         | VARCHAR(255) | Eメールアドレス                  |
-| 作成日時         | created_at    | DATETIME     | ユーザーの作成日時               |
-| いいね数         | like_count    | INT          | ユーザーが受けたいいねの数        |
-| コメント         | comment       | TEXT         | ユーザーへのコメント              |
-<br>
-
+| 日記ID               | log_id            | INT          | 夢日記の一意の識別子             |
+| ユーザーID       | user_id       | INT          | 夢日記を作成したユーザーのID     |
+| タイトル         | title         | VARCHAR(255) | 夢日記のタイトル                 |
+| 内容             | content       | TEXT         | 夢日記の内容                     |
+| 作成日時         | created_at    | DATETIME     | 夢日記の作成日時                 |
+| アイコン         | icon          | 未定 | 夢日記のアイコン画像のパス       |
+| ハッシュタグ     | hashtag       | VARCHAR(255) | 夢日記に関連付けられたハッシュタグ |
+| いいね数         | like_count    | INT          | 夢日記が受けたいいねの数          |
+| コメント         | comment       | TEXT         | 夢日記へのコメント                |
 
 
 
