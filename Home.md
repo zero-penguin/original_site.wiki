@@ -213,8 +213,11 @@ https://drive.google.com/file/d/19TGOHTDOYloas9g-YIx5mdla1MIDf9Rr/view?usp=shari
 | ID         | INT            | 夢日記の一意の識別子                    |
 | ユーザーID    | INT            | 夢日記を作成したユーザーのID              |
 | タイトル      | VARCHAR(255)   | 夢日記のタイトル                          |
+| 作成日時       | DATETIME     | 夢日記の作成日時                           |
 | 内容        | TEXT           | 夢日記の詳細な内容                         |
 | アイコン      | 未定 | 夢日記の内容に基づいて生成されたアイコン      |
 | ハッシュタグ   | VARCHAR(255)   | 夢日記に関連するハッシュタグ               |
 <br>
+
+
 
