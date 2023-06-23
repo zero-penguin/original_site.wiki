@@ -199,7 +199,7 @@ https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&n
 
 # ER図<br>
 
-<img src="file:///C:/Users/arato/Downloads/ER_ForOriginalsite%20(1).svg">
+![ER_ForOriginalsite](https://github.com/zero-penguin/original_site/assets/128264947/30178eb8-cd03-4d71-a17f-6428d404c882)
 <br>
 
 # データ設計書<br>
