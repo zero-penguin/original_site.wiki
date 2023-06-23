@@ -190,8 +190,9 @@ Twitter<br>
 | 投稿検索機能        | ユーザーはユーザー名で検索できる。<br>ユーザーは#タグで検索できる。 |<br><br>
 
 # 画面設計図<br>
-https://drive.google.com/file/d/1J4AUKsfH56dZeWdPIlx6cgonzRfnNp9x/view?usp=sharinghttps://drive.google.com/file/d/1J4AUKsfH56dZeWdPIlx6cgonzRfnNp9x/view?usp=sharing
+![ui drawio](https://github.com/zero-penguin/original_site/assets/128264947/e8b9e880-62e9-4b0e-b574-6e68ea872e91)
 <br>
+
 # 画面遷移図<br>
 
 https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1iFzuuOFcFXbHkmf2RRjVHScSEOnIjvvB
