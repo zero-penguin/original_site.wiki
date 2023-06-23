@@ -13,6 +13,7 @@
 
 # 用語定義
 
+
 夢<br>
 睡眠時に見る夢。<br>
 
@@ -195,7 +196,7 @@ Twitter<br>
 
 # 画面遷移図<br>
 
-https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1iFzuuOFcFXbHkmf2RRjVHScSEOnIjvvB
+![flowchart drawio](https://github.com/zero-penguin/original_site/assets/128264947/4c5afa5f-e1ac-4e4f-bd5c-c85700f2da35)
 <br>
 
 # ER図<br>
